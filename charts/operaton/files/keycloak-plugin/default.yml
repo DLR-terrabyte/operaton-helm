@@ -1,5 +1,8 @@
 operaton.bpm:
   run:
+    auth:
+      enabled: true
+      authentication-provider: oauth2
     cors:
       enabled: true
       allowed-origins: "*"
