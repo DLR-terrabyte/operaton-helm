@@ -11,6 +11,48 @@ entries:
         - name: Operaton BPM
           url: https://github.com/operaton/operaton
     apiVersion: v2
+    appVersion: 2.2.2
+    created: "2026-12-04T01:26:22.092275737Z"
+    dependencies:
+    - alias: postgres
+      condition: postgres.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.6.2
+    description: 'Helm chart for Operaton '
+    digest: 30f454e7c9cba31d82e8c347735663045143944cbba1bca19363bd985f4c7142
+    home: https://operaton.org
+    icon: https://operaton.github.io/operaton-helm/operaton-logo.png
+    keywords:
+    - bpm
+    - bpmn
+    - operaton
+    - operaton-engine
+    - dmn
+    - process-engine
+    - workflow
+    maintainers:
+    - name: Jaye
+      url: https://github.com/jmaster1985
+    name: operaton
+    sources:
+    - https://github.com/operaton/operaton-helm/tree/main/charts/operaton
+    - https://github.com/operaton/operaton-docker
+    - https://github.com/operaton/operaton
+    type: application
+    urls:
+    - https://github.com/DLR-terrabyte/operaton-helm/releases/download/operaton-1.0.11/operaton-1.0.11.tgz
+    version: 1.0.11
+  - annotations:
+      artifacthub.io/changes: ""
+      artifacthub.io/links: |
+        - name: Operaton BPM Helm chart
+          url: https://github.com/operaton/operaton-helm/tree/main/charts/operaton
+        - name: Operaton BPM Docker
+          url: https://github.com/operaton/operaton-docker
+        - name: Operaton BPM
+          url: https://github.com/operaton/operaton
+    apiVersion: v2
     appVersion: 2.2.0
     created: "2026-10-27T15:59:04.683817646Z"
     dependencies:
@@ -391,4 +433,4 @@ entries:
     urls:
     - https://github.com/operaton/operaton-helm/releases/download/operaton-1.0.1/operaton-1.0.1.tgz
     version: 1.0.1
-generated: "2026-10-27T15:59:04.683843986Z"
+generated: "2026-12-04T01:26:22.092309057Z"
